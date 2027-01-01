@@ -44,6 +44,16 @@ University-Management-System/
 5. Wait for Maven dependencies to load.
 6. Run the project.
 
+## Demo login (fictional sample data)
+
+This is an in-memory student prototype; all sample contact details are fictional.
+
+- Student accounts: `student1`, `student2`, `student3`, `student4`
+- Professor accounts: `professor1`, `professor2`
+- Demo password for each account: `demo123`
+
+These are local demonstration credentials, not production authentication.
+
 ## 📌 Project Information
 
 - **Project Type:** Desktop Application
