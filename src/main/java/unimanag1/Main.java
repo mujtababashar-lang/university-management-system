@@ -42,7 +42,7 @@ abstract class Person {
 }
 
 abstract class BaseFrame extends JFrame {
-    protected static final String AUTHOR_CREDIT = "Built by Muhammad Mujtaba Bashar (FA25-BSE-148)";
+    protected static final String AUTHOR_CREDIT = "Built by Muhammad Mujtaba Bashar";
 
     protected final Color bgOffWhite = new Color(244, 247, 251);
     protected final Color cardWhite = Color.WHITE;
@@ -403,25 +403,25 @@ class DataStore {
         courses.add(oop);
         courses.add(ict);
 
-        Address addr = new Address("Street 5", "Abbottabad", "KPK", "22010");
+        Address addr = new Address("Demo Street", "Demo City", "Pakistan", "00000");
 
-        UserAccount profAcc1 = new UserAccount(201, "ayesha", "ayesha123", "PROFESSOR");
-        UserAccount profAcc2 = new UserAccount(202, "sana", "sana123", "PROFESSOR");
+        UserAccount profAcc1 = new UserAccount(201, "professor1", "demo123", "PROFESSOR");
+        UserAccount profAcc2 = new UserAccount(202, "professor2", "demo123", "PROFESSOR");
 
-        Professor p1 = new Professor(1, "Maam Ayesha", "ayesha@university.edu", cs, profAcc1);
-        Professor p2 = new Professor(2, "Maam Sana", "sana@university.edu", cs, profAcc2);
+        Professor p1 = new Professor(1, "Demo Professor 1", "professor1@example.invalid", cs, profAcc1);
+        Professor p2 = new Professor(2, "Demo Professor 2", "professor2@example.invalid", cs, profAcc2);
         professors.add(p1);
         professors.add(p2);
 
-        UserAccount acc1 = new UserAccount(101, "mujtaba148", "pass123", "STUDENT");
-        UserAccount acc2 = new UserAccount(102, "ilham001", "ilham123", "STUDENT");
-        UserAccount acc3 = new UserAccount(103, "maryum002", "maryum123", "STUDENT");
-        UserAccount acc4 = new UserAccount(104, "tayyaba003", "tayyaba123", "STUDENT");
+        UserAccount acc1 = new UserAccount(101, "student1", "demo123", "STUDENT");
+        UserAccount acc2 = new UserAccount(102, "student2", "demo123", "STUDENT");
+        UserAccount acc3 = new UserAccount(103, "student3", "demo123", "STUDENT");
+        UserAccount acc4 = new UserAccount(104, "student4", "demo123", "STUDENT");
 
-        Student s1 = new Student(148, "Muhammad Mujtaba Bashar", "mujtaba@cuiatd.com", "03126222515", addr, acc1);
-        Student s2 = new Student(1, "Ilham", "ilham@cuiatd.com", "03000000001", addr, acc2);
-        Student s3 = new Student(2, "Maryum", "maryum@cuiatd.com", "03000000002", addr, acc3);
-        Student s4 = new Student(3, "Tayyaba", "tayyaba@cuiatd.com", "03000000003", addr, acc4);
+        Student s1 = new Student(1001, "Demo Student 1", "student1@example.invalid", "00000000001", addr, acc1);
+        Student s2 = new Student(1, "Demo Student 2", "student2@example.invalid", "00000000002", addr, acc2);
+        Student s3 = new Student(2, "Demo Student 3", "student3@example.invalid", "00000000003", addr, acc3);
+        Student s4 = new Student(3, "Demo Student 4", "student4@example.invalid", "00000000004", addr, acc4);
 
         studentRepo.add(s1);
         studentRepo.add(s2);
@@ -431,8 +431,8 @@ class DataStore {
         allPeople.addAll(studentRepo.getAll());
         allPeople.addAll(professors);
 
-        Grade g1 = new Grade(1, 148, oop, 88.5f);
-        Grade g2 = new Grade(2, 148, ict, 92.0f);
+        Grade g1 = new Grade(1, 1001, oop, 88.5f);
+        Grade g2 = new Grade(2, 1001, ict, 92.0f);
         Grade g3 = new Grade(3, 1, oop, 91.0f);
 
         grades.add(g1);
